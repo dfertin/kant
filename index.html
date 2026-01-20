@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Museo+Moderno&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+    <header>
+        <img src="images\kan__2_-removebg-preview.png" alt="Логотип кафе">
+        <nav>
+        <ul>
+            <li><a href="#main">Главная</a></li> 
+            <li><a href="#menu">Меню</a></li>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+    </header> 
+
+<section id="main" class="spacer">
+    <div class="text-center">
+        <h1>ДОБРО ПОЖАЛОВАТЬ В НАШЕ КАФЕ!</h1>
+        <p>Лучшее место для отдыха и вкусной еды</p>
+    </div>
+    <div class="image-container">
+        <img src="images\Дизайн без названия (15).png" alt="фоновое изображение кафе">
+    </div>
+</section>
+
+
+    <main> 
+
+        <section id="menu">
+            <h2 class="title">Меню</h2>
+
+            <div class="category-list">
+                <a class="category" href="pages/menu.html">
+                    <img src="images\Roller Grill International _ How to Make Classic Restaurant-Style Belgian Waffles.jfif" alt="Новинки">
+                    <span>Новинки</span>
+                </a>
+
+                <a class="category" href="pages/menu.html">
+                    <img src="images\Creamy Oreo Milkshake With Toppings, Milkshake, Dessert, Chocolate PNG Transparent Image and Clipart for Free Download.jfif" alt="Напитки">
+                    <span>Напитки</span>
+                </a>
+
+                <a class="category" href="pages/menu.html">
+                    <img src="images\𝗣𝗇𝗀 🍰.jfif" alt="Десерты">
+                    <span>Десерты</span>
+                </a>
+
+                <a class="category" href="pages/menu.html">
+                    <img src="images\AI generated croissant on transparent background isolated.jfif" alt="Закуски">
+                    <span>Закуски</span>
+                </a>
+                <button class="view-menu-button" onclick="window.location.href='pages/menu.html'">Посмотреть полное меню</button>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="title">О нас</h2>
+            <div class="about-content">
+                <img src="images/РЕСТОЛАВКА.jfif" alt="Изображение кафе" class="about-img">
+                <div class="about-text">
+                    <p>Мы предлагаем уютную атмосферу и вкусную еду.</p>
+                    <p>Наше кафе открыто с 8:00 до 22:00 каждый день.</p>
+                    <button class="view-more-button" onclick="window.location.href='pages/about.html'">Узнать больше</button>
+                </div> 
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="title">Контакты</h2>
+            <p>Свяжитесь с нами по телефону или электронной почте.</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+            <p>Email: kant@cafe.com</p>
+            <button class="contact-button" onclick="window.location.href='pages/contacts.html'" >Связаться с нами</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Кафе. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,334 @@
+
+#menu {
+    padding: 60px 32px;
+    text-align: center;
+}
+
+#menu .title {
+    font-size: 32px;
+    margin-bottom: 32px;
+    font-family: 'Museo Moderno', cursive;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    position: relative;
+    padding-bottom: 90px;
+    align-items: center;
+}
+
+.category {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 200px;
+    text-decoration: none;
+}
+
+.category img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.category span {
+    font-size: 20px;
+    font-weight: 500;
+    color: #00a2ff;
+}
+
+.category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 2px #00a2ff;
+}
+
+.view-menu-button {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #00a2ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.view-menu-button:hover {
+    background-color: #006f9c;
+}
+
+@media (max-width: 768px) {
+    .category-list {
+        flex-direction: column;
+        gap: 16px;
+        padding-bottom: 120px;
+    }
+
+    .category {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+.view-more-button{
+    margin-top: 30px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #00a2ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.view-more-button:hover {
+    background-color: #006f9c;
+}
+
+.contact-button{
+    margin-top: 16px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #00a2ff;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.contact-button:hover {
+    background-color: #cadaed;
+}
+
+.nav-btn {
+    background-color: #ffffff;
+    color: #00a2ff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: #e0f0ff;
+}
+
+
+.vie-menu-button {
+    margin: -20px auto 0;
+    display: block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #00a2ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.vie-menu-button:hover {
+    background-color: #0086d1;
+}
+
+.page-title {
+    font-size: 25px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.top-left {
+    position: absolute;
+    left: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: #00a2ff;
+    font-weight: 600;
+    font-size: 16px;
+    background-color: rgb(255, 255, 255);
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.nav-btn:hover {
+    background-color: rgb(255, 255, 255);
+}
+
+main.contacts-page h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+main.contacts-page p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #00a2ff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+    background-color: rgba(44, 44, 44, 0.7);
+    transform: translateY(-2px);
+}
+
+
+#menu {
+    padding: 60px 32px;
+    text-align: center;
+}
+
+#menu .title {
+    font-size: 32px;
+    margin-bottom: 32px;
+    font-family: 'Museo Moderno', cursive;
+}
+
+.category-list {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.category {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 200px;
+    text-decoration: none;
+}
+
+.category img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.category span {
+    font-size: 20px;
+    font-weight: 500;
+    color: #00a2ff;
+}
+
+.category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 2px #00a2ff;
+}
+
+.home-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: white;
+    color: #00a2ff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s;
+}
+
+.home-btn:hover {
+    background: #ffeaea;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.filters button {
+    background: #00a2ff;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background: #1ab7ff;
+}
+
+.food-card {
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.food-img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.price {
+    font-weight: bold;
+    color: #00a2ff;
+    margin: 0.5rem 0;
+}
+
+.food-card button {
+    background: #00a2ff;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}

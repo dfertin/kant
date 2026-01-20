@@ -1,0 +1,494 @@
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+header img {
+    height: 90px;
+}
+
+header nav ul {
+    display: flex;
+    gap: 28px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #00a2ff;
+    font-weight: 500;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #000000;
+}
+
+
+.spacer {
+    position: relative;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fffce3;
+    overflow: hidden;
+}
+
+.text-center {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.text-center h1 {
+    font-size: 36px;
+    color: #00a2ff;
+    text-transform: uppercase;
+    margin: 0;
+    font-family: 'Museo Moderno', cursive;
+}
+
+.spacer {
+    position: relative;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.image-container img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.text-center {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    top: -20px;
+}
+
+.text-center h1 {
+    font-size: 50px;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-family: 'Museo Moderno', cursive;
+    margin: 0;
+    text-align: center;
+    text-shadow: 
+        2px 2px 4px rgba(7, 39, 144, 0.6),
+       -2px 2px 4px rgba(7, 39, 144, 0.6),
+        2px -2px 4px rgba(7, 39, 144, 0.6),
+       -2px -2px 4px rgba(7, 39, 144, 0.6);
+}
+#menu .title {
+    font-size: 40px;
+    margin-bottom: 32px;
+    font-family: 'Museo Moderno', cursive;
+    color: #000000;
+}
+.text-center p {
+    font-size: 24px;
+    margin-top: 16px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 
+        1px 1px 3px rgba(7, 39, 144, 0.6),
+       -1px 1px 3px rgba(7, 39, 144, 0.6),
+        1px -1px 3px rgba(7, 39, 144, 0.6),
+       -1px -1px 3px rgba(7, 39, 144, 0.6);
+}
+
+
+#about {
+    padding: 40px 20px;
+}
+
+#about .title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-family: 'Museo Moderno', cursive;
+    color: #000000;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 20px 20px;
+
+}
+
+.about-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    transform: translateX(20px);
+}
+
+.about-text {
+    font-size: 20px;
+    max-width: 1500px;
+    text-align: left;
+    color: #00a2ff;
+}
+
+#contact {
+    padding: 20px 40px;
+    text-align: center;
+    background-color: #00a2ff;
+}
+#contact .title {
+    font-size: 30px;
+    margin-bottom: 16px;
+    font-family: 'Museo Moderno', cursive;
+    color: #000000;
+}
+#contact p {
+    font-size: 18px;
+    color: #d1d1d1;
+    margin: 8px 0;
+}
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+footer .container {
+    padding: 20px 0;
+}
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about-img {
+        width: 200px;
+        height: 200px;
+        transform: translateX(0);
+    }
+
+    .about-text {
+        font-size: 16px;
+        max-width: 100%;
+        text-align: center;
+    }
+}
+
+
+
+.hero {
+    position: relative;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #00a2ff;
+
+}
+
+.hero-text h1 {
+    font-family: 'Museo Moderno', cursive;
+    font-size: 25px;
+    color: #ffffff;
+}
+
+.hero-buttons {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.about-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.about-block {
+    margin-bottom: 40px;
+
+}
+
+.about-image {
+    width: 650px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+.about-block h2 {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #00a2ff;
+}
+
+.about-block p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: left;
+}
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 2000px;
+    margin: 0 auto;
+}
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.feature-card {
+    background-color: #f0f8ff;
+    color: #00a2ff;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    padding: 24px 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+}
+.feature-card img {
+    width: 200px;
+    height: 130px;
+    border-radius: 16px;
+}
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+footer {
+    background-color: #000000;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+header.top-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px 0;
+    background-color: #00a2ff;
+}
+
+main.contacts-page {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 40px;
+    gap: 20px;
+    text-align: center;
+    background-color: #e4f0fa;
+    padding: 40px;
+
+}
+
+
+main.contacts-page h2 {
+    font-size: 28px;
+    color: #00a2ff;
+    margin-bottom: 10px;
+}
+main.contacts-page p {
+    font-size: 18px;
+    color: #333333;
+}
+
+@media (max-width: 768px) {
+    .page-title {
+        font-size: 28px;
+    }
+
+    main.contacts-page h2 {
+        font-size: 24px;
+    }
+
+    main.contacts-page p {
+        font-size: 16px;
+    }
+}
+
+.menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #00a2ff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+}
+.menu-title {
+    font-size: 25px;
+    color: #ffffff;
+    font-family: 'Museo Moderno', cursive;
+    margin: 0;
+
+}
+.menu-header h1 {
+    color: #ffffff;
+}
+
+.menu-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 30px;
+    padding: 2rem 8rem;
+}
+
+.menu-section {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.menu-section.fade-out {
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+.menu-section.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 576px) {
+    header {
+        padding: 8px 16px;
+    }
+    header img {
+        height: 60px;
+    }
+    header nav ul {
+        gap: 16px;
+    }
+    header nav ul li a {
+        font-size: 14px;
+    }
+    .spacer {
+        height: 300px;
+    }
+    .text-center h1 {
+        font-size: 28px;
+    }
+    .about-image {
+        width: 100%;
+        height: auto;
+        max-width: 250px;
+    }
+    .menu-header {
+        padding: 15px 20px;
+    }
+    .menu-title {
+        font-size: 20px;
+    }
+    .menu-section {
+        padding: 1rem 1rem;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .home-btn {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+}
+
+@media (min-width: 577px) and (max-width: 768px) {
+    header {
+        padding: 10px 20px;
+    }
+    header img {
+        height: 75px;
+    }
+    header nav ul {
+        gap: 20px;
+    }
+    header nav ul li a {
+        font-size: 16px;
+    }
+    .spacer {
+        height: 400px;
+    }
+    .text-center h1 {
+        font-size: 32px;
+    }
+    .about-image {
+        width: 300px;
+        height: 300px;
+    }
+    .menu-header {
+        padding: 18px 30px;
+    }
+    .menu-title {
+        font-size: 22px;
+    }
+    .menu-section {
+        padding: 1.5rem 3rem;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 992px) {
+    .spacer {
+        height: 450px;
+    }
+    .text-center h1 {
+        font-size: 34px;
+    }
+    .menu-section {
+        padding: 2rem 4rem;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+}
+
+
+
+

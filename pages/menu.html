@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+</head>
+</head>
+<body>
+  <header class="menu-header">
+    <a href="../index.html" class="home-btn">← На главную</a>
+    <div class="menu-spacer">
+      <h1 class="menu-title">Меню</h1>
+    </div>
+  </header>
+
+  <div class="filters">
+    <button onclick="filterMenu('All')">Всё</button>
+    <button onclick="filterMenu('Snacks')">Выпечки</button>
+    <button onclick="filterMenu('Dessert')">Десерты</button>
+    <button onclick="filterMenu('Drink')">Напитки</button>
+
+  </div>
+
+    <section class="menu-section" id="menuSection">
+    <div class="food-card" data-category="Drink">
+      <img src="../images\Creamy Oreo Milkshake With Toppings, Milkshake, Dessert, Chocolate PNG Transparent Image and Clipart for Free Download.jfif" alt="Орео" class="food-img">
+      <h3>Молочный коктейль Орео</h3>
+      <p class="price">₸2000</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Drink">
+      <img src="../images\strawberrydrink.png" alt="Клубника" class="food-img">
+      <h3>Клубничный коктейль</h3>
+      <p class="price">₸2000</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Drink">
+      <img src="../images\zainab.png" alt="Тропические" class="food-img">
+      <h3>Тропический коктейль</h3>
+      <p class="price">₸2000</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Drink">
+      <img src="../images\icecaramel.png" alt="Карамель" class="food-img">
+      <h3>Айс латте с карамелью</h3>
+      <p class="price">₸2200</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Drink">
+      <img src="../images\avocado.png" alt="Авокадо" class="food-img">
+      <h3>Авокадо коктейль</h3>
+      <p class="price">₸3500</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\AI generated croissant on transparent background isolated.jfif" alt="Круаcсан" class="food-img">
+      <h3>Круаcсан</h3>
+      <p class="price">₸3500</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\клубникаторт.png" alt="клубникаторт" class="food-img">
+      <h3>Клубничный торт</h3>
+      <p class="price">₸3900</p>
+      <button>Добавить</button>
+    </div>
+    
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\птичка молоко торт.png" alt="птичкаторт" class="food-img">
+      <h3>Птичье молоко торт</h3>
+      <p class="price">₸3900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\черникаторт.png" alt="черникаторт" class="food-img">
+      <h3>Черничный торт</h3>
+      <p class="price">₸3900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\пикмиторт.png" alt="пикмиторт" class="food-img">
+      <h3>Пикми торт</h3>
+      <p class="price">₸3900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Snacks">
+      <img src="../images\мача торт.png" alt="мачаторт" class="food-img">
+      <h3>Мача торт</h3>
+      <p class="price">₸3900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Dessert">
+      <img src="../images\клубничныйпочник.png" alt="клубничныйпонч" class="food-img">
+      <h3>Клубничный пончик</h3>
+      <p class="price">₸900</p>
+      <button>Добавить</button>
+    </div>
+  
+    <div class="food-card" data-category="Dessert">
+      <img src="../images\посыпкапончик.png" alt="посыпкапон" class="food-img">
+      <h3>Посыпка пончик</h3>
+      <p class="price">₸900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Dessert">
+      <img src="../images\бархатпончик.png" alt="бархатпончик" class="food-img">
+      <h3>Бархат пончик</h3>
+      <p class="price">₸900</p>
+      <button>Добавить</button>
+    </div>
+
+    <div class="food-card" data-category="Dessert">
+      <img src="../images\шоколадпончик.png" alt="шоколадныйпончик" class="food-img">
+      <h3>Шоколадный пончик</h3>
+      <p class="price">₸900</p>
+      <button>Добавить</button>
+    </div>
+  
+
+  </section>
+
+  <script>
+    function filterMenu(category) {
+      const menuSection = document.getElementById('menuSection');
+      const cards = document.querySelectorAll('.food-card');
+
+      menuSection.classList.add('fade-out');
+
+      setTimeout(() => {
+        cards.forEach(card => {
+          const match = category === 'All' || card.dataset.category === category;
+          card.style.display = match ? 'block' : 'none';
+        });
+
+        menuSection.classList.remove('fade-out');
+        menuSection.classList.add('fade-in');
+
+        setTimeout(() => menuSection.classList.remove('fade-in'), 300);
+      }, 300);
+    }
+  </script>
+</body>
+</html>
