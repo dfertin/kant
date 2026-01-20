@@ -1,8 +1,15 @@
+html, 
+body {
+    height: 100%;
+}
+
 body {
     font-family: 'Museo Moderno', cursive;
     font-weight: 400;
     color: #000000;
     line-height: 1.5;
+    background-color: #ffffff;
+    overflow-x: hidden;
 }
 
 .title {
@@ -10,7 +17,12 @@ body {
     font-size: 28px;
     margin-bottom: 16px;
     color: #00a2ff;
+}
 
+.page-title {
+    font-size: 25px;
+    text-align: center;
+    color: #ffffff;
 }
 
 .item-name {
@@ -25,5 +37,44 @@ body {
     font-weight: 500;
 }
 
+:root {
+    --primary-color: #00a2ff;
+    --secondary-color: #000000;
+    --text-color: #333333;
+    --text-muted: #6b6b6b;
+    --bg-light: #f0f8ff;
+    --bg-yellow: #fffce3;
+    --bg-contact: #e4f0fa;
+    --white: #ffffff;
+    --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
 
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+    
+    .title {
+        font-size: 24px;
+    }
+    
+    .page-title {
+        font-size: 22px;
+    }
+}
 
+@media (max-width: 480px) {
+    body {
+        font-size: 15px;
+    }
+    
+    .title {
+        font-size: 20px;
+    }
+    
+    .page-title {
+        font-size: 18px;
+    }
+}

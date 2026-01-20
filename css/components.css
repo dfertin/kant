@@ -1,61 +1,5 @@
-
-#menu {
-    padding: 60px 32px;
-    text-align: center;
-}
-
-#menu .title {
-    font-size: 32px;
-    margin-bottom: 32px;
-    font-family: 'Museo Moderno', cursive;
-}
-
-.category-list {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-    flex-wrap: wrap;
-    position: relative;
-    padding-bottom: 90px;
-    align-items: center;
-}
-
-.category {
-    background-color: #ffffff;
-    border-radius: 16px;
-    padding: 16px 20px;
-    cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    width: 200px;
-    text-decoration: none;
-}
-
-.category img {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-}
-
-.category span {
-    font-size: 20px;
-    font-weight: 500;
-    color: #00a2ff;
-}
-
-.category:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 0 2px #00a2ff;
-}
-
-.view-menu-button {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
+.view-menu-button,
+.vie-menu-button {
     padding: 10px 20px;
     font-size: 16px;
     font-weight: 600;
@@ -67,24 +11,24 @@
     transition: background-color 0.2s ease;
 }
 
-.view-menu-button:hover {
-    background-color: #006f9c;
+.view-menu-button {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
-@media (max-width: 768px) {
-    .category-list {
-        flex-direction: column;
-        gap: 16px;
-        padding-bottom: 120px;
-    }
-
-    .category {
-        width: 100%;
-        max-width: 300px;
-    }
+.vie-menu-button {
+    margin: -20px auto 0;
+    display: block;
 }
 
-.view-more-button{
+.view-menu-button:hover,
+.vie-menu-button:hover {
+    background-color: #0086d1;
+}
+
+.view-more-button {
     margin-top: 30px;
     padding: 10px 20px;
     font-size: 16px;
@@ -96,11 +40,12 @@
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
+
 .view-more-button:hover {
     background-color: #006f9c;
 }
 
-.contact-button{
+.contact-button {
     margin-top: 16px;
     padding: 10px 20px;
     font-size: 16px;
@@ -112,6 +57,7 @@
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
+
 .contact-button:hover {
     background-color: #cadaed;
 }
@@ -123,145 +69,19 @@
     border-radius: 8px;
     font-weight: 600;
     transition: background 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
 }
 
 .nav-btn:hover {
     background-color: #e0f0ff;
 }
 
-
-.vie-menu-button {
-    margin: -20px auto 0;
-    display: block;
-    padding: 10px 20px;
-    font-size: 16px;
-    font-weight: 600;
-    color: #ffffff;
-    background-color: #00a2ff;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
-}
-.vie-menu-button:hover {
-    background-color: #0086d1;
-}
-
-.page-title {
-    font-size: 25px;
-    text-align: center;
-    color: #ffffff;
-}
-
-.top-left {
-    position: absolute;
-    left: 20px;
-    display: flex;
-    gap: 12px;
-}
-
-.nav-btn {
-    text-decoration: none;
-    color: #00a2ff;
-    font-weight: 600;
-    font-size: 16px;
-    background-color: rgb(255, 255, 255);
-    padding: 6px 12px;
-    border-radius: 6px;
-    transition: background-color 0.2s ease;
-}
-
-.nav-btn:hover {
-    background-color: rgb(255, 255, 255);
-}
-
-main.contacts-page h2 {
-    font-size: 20px;
-    margin-bottom: 8px;
-}
-
-main.contacts-page p {
-    font-size: 18px;
-    line-height: 1.6;
-}
-
-.social-links {
-    display: flex;
-    justify-content: center;
-    gap: 16px;
-    margin-top: 10px;
-}
-
-.social-links a {
-    text-decoration: none;
-    font-weight: 500;
-    color: #ffffff;
-    background-color: #00a2ff;
-    padding: 8px 16px;
-    border-radius: 8px;
-    transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.social-links a:hover {
-    background-color: rgba(44, 44, 44, 0.7);
-    transform: translateY(-2px);
-}
-
-
-#menu {
-    padding: 60px 32px;
-    text-align: center;
-}
-
-#menu .title {
-    font-size: 32px;
-    margin-bottom: 32px;
-    font-family: 'Museo Moderno', cursive;
-}
-
-.category-list {
-    display: flex;
-    justify-content: center;
-    gap: 24px;
-    flex-wrap: wrap;
-}
-
-.category {
-    background-color: #ffffff;
-    border-radius: 16px;
-    padding: 16px 20px;
-    cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-    width: 200px;
-    text-decoration: none;
-}
-
-.category img {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-}
-
-.category span {
-    font-size: 20px;
-    font-weight: 500;
-    color: #00a2ff;
-}
-
-.category:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 0 0 2px #00a2ff;
-}
-
 .home-btn {
     position: absolute;
     top: 20px;
     left: 20px;
-    background: white;
+    background: #ffffff;
     color: #00a2ff;
     padding: 8px 14px;
     border-radius: 6px;
@@ -275,25 +95,79 @@ main.contacts-page p {
     background: #ffeaea;
 }
 
-.filters {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    margin: 20px 0;
-}
-
 .filters button {
     background: #00a2ff;
-    color: white;
+    color: #ffffff;
     padding: 8px 16px;
     border-radius: 20px;
     cursor: pointer;
     font-weight: bold;
-    transition: 0.3s;
+    transition: background 0.3s;
+    border: none;
 }
 
 .filters button:hover {
     background: #1ab7ff;
+}
+
+.feature-card {
+    background-color: #f0f8ff;
+    color: #00a2ff;
+    font-weight: 500;
+    font-size: 18px;
+    text-align: center;
+    padding: 24px 16px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-card img {
+    width: 100%;
+    max-width: 200px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.category {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 200px;
+    text-decoration: none;
+}
+
+.category img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.category span {
+    font-size: 20px;
+    font-weight: 500;
+    color: #00a2ff;
+}
+
+.category:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 0 2px #00a2ff;
 }
 
 .food-card {
@@ -303,7 +177,7 @@ main.contacts-page p {
     padding: 1rem;
     text-align: center;
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    transition: 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .food-card:hover {
@@ -327,8 +201,112 @@ main.contacts-page p {
 
 .food-card button {
     background: #00a2ff;
-    color: white;
+    color: #ffffff;
     padding: 8px 16px;
     border-radius: 6px;
     cursor: pointer;
+    border: none;
+    transition: background 0.3s;
+}
+
+.food-card button:hover {
+    background: #0086d1;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #00a2ff;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    background-color: rgba(44, 44, 44, 0.7);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .feature-card {
+        padding: 20px 12px;
+        font-size: 16px;
+    }
+    
+    .category {
+        width: 160px;
+        padding: 12px 16px;
+    }
+    
+    .category img {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .category span {
+        font-size: 18px;
+    }
+    
+    .filters button {
+        padding: 6px 12px;
+        font-size: 15px;
+    }
+    
+    .social-links a {
+        padding: 10px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .feature-card img {
+        max-width: 160px;
+        height: 100px;
+    }
+    
+    .category {
+        width: 140px;
+        padding: 12px;
+    }
+    
+    .category img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .category span {
+        font-size: 16px;
+    }
+    
+    .food-img {
+        height: 120px;
+    }
+    
+    .view-menu-button,
+    .vie-menu-button,
+    .view-more-button,
+    .contact-button,
+    .nav-btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+    
+    .home-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+    
+    .filters button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+    .category {
+        width: 100%;
+        max-width: 200px;
+        margin: 0 auto;
+    }
 }

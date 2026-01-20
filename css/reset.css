@@ -2,19 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
-
-html, body {
-    height: 100%;
-}
-
-body {
-    line-height: 1.5;
-}
-
-ul, ol {
+ul, 
+ol {
     list-style: none;
 }
 
@@ -38,4 +33,16 @@ select {
     background: none;
 }
 
+button {
+    cursor: pointer;
+}
 
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: inherit;
+    font-size: inherit;
+}
